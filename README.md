@@ -1,6 +1,5 @@
 # Network-Analysis-of-the-Mathematics-Curriculum-
 Network Analysis of the Mathematics Curriculum for Identifying Bottlenecks and Skill Gaps with the Help of Artificial Intelligence 
-# Course–Skill Knowledge Graph for a Mathematics Curriculum
 
 Four Jupyter notebooks (comments are in Persian) that analyze a prerequisite graph, predict course–skill links, and suggest courses for skill gaps.
 
